@@ -1,0 +1,1 @@
+While this project will pull in relevant graphs and information published by various space weather agencies - one of the core "value-adds" is it's ability to emulate a humans interpretation (albeit crudely) of a variety of factors impacting the likelihood of seeing an Aurora.
